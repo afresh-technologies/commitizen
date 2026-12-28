@@ -1113,18 +1113,18 @@ pytest = ">=5.0"
 
 [[package]]
 name = "pytest-freezer"
-version = "0.4.6"
+version = "0.4.9"
 description = "Pytest plugin providing a fixture interface for spulec/freezegun"
 category = "dev"
 optional = false
 python-versions = ">=3.6"
 files = [
-    {file = "pytest_freezer-0.4.6-py3-none-any.whl", hash = "sha256:ca549c30a7e12bc7b242978b6fa0bb91e73cd1bd7d5b2bb658f0f9d7f1694cac"},
-    {file = "pytest_freezer-0.4.6.tar.gz", hash = "sha256:8e88cd571d3ba10dd9e0cc09897eb01c32a37bef5ca4ff7c4ea8598c91aa6d96"},
+    {file = "pytest_freezer-0.4.9-py3-none-any.whl", hash = "sha256:8b6c50523b7d4aec4590b52bfa5ff766d772ce506e2bf4846c88041ea9ccae59"},
+    {file = "pytest_freezer-0.4.9.tar.gz", hash = "sha256:21bf16bc9cc46bf98f94382c4b5c3c389be7056ff0be33029111ae11b3f1c82a"},
 ]
 
 [package.dependencies]
-freezegun = ">=1.0"
+freezegun = ">=1.1"
 pytest = ">=3.6"
 
 [[package]]
@@ -1698,4 +1698,4 @@ testing = ["big-O", "flake8 (<5)", "jaraco.functools", "jaraco.itertools", "more
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.7"
-content-hash = "3d321cb8e26203f8ca2e009a00f5ceaba1fa4f25a6d26e110e21e0f1a82dffe6"
+content-hash = "bc20657981f5883850695d792591a0507708ef1beacfb0225a631b8f53c2a34b"
