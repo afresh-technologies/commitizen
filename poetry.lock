@@ -382,14 +382,14 @@ toml = ["tomli"]
 
 [[package]]
 name = "decli"
-version = "0.6.0"
+version = "0.6.2"
 description = "Minimal, easy-to-use, declarative cli tool"
 category = "main"
 optional = false
 python-versions = ">=3.7"
 files = [
-    {file = "decli-0.6.0-py3-none-any.whl", hash = "sha256:d5ed1d509f5a6cf765a4d7350f7ffb0be0c1770840cbd38b05fb0aab642645e8"},
-    {file = "decli-0.6.0.tar.gz", hash = "sha256:2915a55525ef2b1a0ce88b8ccba62ac22df5b6ff3ed2094448e0f951f08e7ba5"},
+    {file = "decli-0.6.2-py3-none-any.whl", hash = "sha256:2fc84106ce9a8f523ed501ca543bdb7e416c064917c12a59ebdc7f311a97b7ed"},
+    {file = "decli-0.6.2.tar.gz", hash = "sha256:36f71eb55fd0093895efb4f416ec32b7f6e00147dda448e3365cf73ceab42d6f"},
 ]
 
 [[package]]
@@ -1695,4 +1695,4 @@ testing = ["big-O", "flake8 (<5)", "jaraco.functools", "jaraco.itertools", "more
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.7"
-content-hash = "b4c1cc84abcbd12c0e69cd9f9f614a2066f81e83bf938ad3d7fe3a21bff289d4"
+content-hash = "80f443730d82de247c41992c568fe68d855986ea9fe14f6e2b63fd7e88fac9b9"
